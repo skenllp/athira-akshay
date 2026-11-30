@@ -2352,7 +2352,10 @@
       <rect x="14" y="4" width="4" height="16"></rect>
     </svg>
   </button>
-  <audio id="bg-music" loop src="music.webm"></audio>
+  <audio id="bg-music" loop preload="auto" playsinline>
+    <source src="music.mp3" type="audio/mpeg">
+    <source src="music.webm" type="audio/webm">
+  </audio>
 
   <script src="lib/gsap.min.js"></script>
   <script src="lib/ScrollTrigger.min.js"></script>
