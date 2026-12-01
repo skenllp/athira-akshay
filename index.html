@@ -2032,8 +2032,9 @@
     #chapter-reception .event-video-wrap video { object-fit: contain; background: #f6e4dc; }
 
     .hero-names .name-part { display: inline-block; white-space: nowrap; }
+    @media (min-width: 641px) { #hero { justify-content: flex-end; padding-bottom: 130px; } }
     @media (max-width: 640px) {
-      #hero { justify-content: flex-start; padding-top: 15vh; }
+      #hero { justify-content: center; padding-top: 0; padding-bottom: 0; }
       .hero-names { font-size: 12.4vw; }
       .hero-names .amp { margin: 0 4px; }
       .hero-invite { font-size: 11.5px; letter-spacing: 3px; }
@@ -2078,7 +2079,7 @@
 
     <!-- PAGE 2 — HERO: WE JOYFULLY INVITE YOU -->
     <section id="hero" class="section bg-section">
-      <div class="bg-layer" id="hero-bg" style="background-image:url('hero-bg.jpg');background-position:center 30%;"></div>
+      <div class="bg-layer" id="hero-bg" style="background-image:url('hero-bg.jpg');background-position:center 6%;"></div>
       <div class="veil"
         style="background:linear-gradient(180deg, rgba(34,10,20,0.40) 0%, rgba(34,10,20,0.62) 34%, rgba(34,10,20,0.66) 62%, rgba(34,10,20,0.45) 100%);">
       </div>
@@ -2102,18 +2103,6 @@
         <div class="couple-copy">
           <p>A thousand little moments, six beautiful years, and one promise to last a lifetime. With the blessings of
             our families, we joyfully invite you to celebrate our wedding reception.</p>
-        </div>
-        <div class="families">
-          <div class="family">
-            <div class="f-name">Athira</div>
-            <div class="f-rel">Daughter of</div>
-            <div class="f-par"><b>Ashamol Kallurumbil</b><br>&amp; Late <b>Binumon Medapallil</b></div>
-          </div>
-          <div class="family">
-            <div class="f-name">Akshay</div>
-            <div class="f-rel">Son of</div>
-            <div class="f-par"><b>Saji Jacob</b><br>&amp; <b>Santhosh Tharian</b></div>
-          </div>
         </div>
         <div class="divider"></div>
         <div class="scratch-wrap">
@@ -2325,7 +2314,7 @@
 
     <!-- LAST PAGE — THANK YOU -->
     <section id="footer-section" class="section bg-section">
-      <div class="bg-layer" id="footer-bg" style="background-image:url('footer-bg.jpg');background-position:center 45%;animation-duration:34s;"></div>
+      <div class="bg-layer" id="footer-bg" style="background-image:url('footer-bg.jpg');background-position:center 20%;animation-duration:34s;"></div>
       <div class="veil"
         style="background:linear-gradient(180deg, rgba(34,10,20,0.45), rgba(34,10,20,0.62) 40%, rgba(24,8,14,0.78));">
       </div>
